@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://t5ywydlivhki"]
+
+[node name="TextureRect" type="TextureRect"]
+offset_right = 470.0
+offset_bottom = 338.0
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Node2D"]
